@@ -206,11 +206,11 @@ public class DatabaseSetupWizard extends JDialog {
             channelField.setText(currentProperties.getProperty("db.channel_binding", ""));
         } else {
             if (isNeon) {
-                hostField.setText("ep-bitter-shape-ao181nfq.c-2.ap-southeast-1.aws.neon.tech");
+                hostField.setText("");
                 portField.setText("5432");
-                dbNameField.setText("neondb");
-                userField.setText("neondb_owner");
-                passField.setText("npg_bl3CLUw1aSAk");
+                dbNameField.setText("");
+                userField.setText("");
+                passField.setText("");
                 sslField.setText("require");
                 channelField.setText("require");
             } else {
@@ -360,11 +360,11 @@ public class DatabaseSetupWizard extends JDialog {
             content.append("db.password=").append(password).append("\n");
             content.append("\n# For Neon (PostgreSQL) online, uncomment the following block and comment the MySQL block:\n");
             content.append("# db.type=postgresql\n");
-            content.append("# db.host=ep-bitter-shape-ao181nfq.c-2.ap-southeast-1.aws.neon.tech\n");
+            content.append("# db.host=your-neon-host.neon.tech\n");
             content.append("# db.port=5432\n");
-            content.append("# db.name=neondb\n");
-            content.append("# db.user=neondb_owner\n");
-            content.append("# db.password=npg_bl3CLUw1aSAk\n");
+            content.append("# db.name=your_database_name\n");
+            content.append("# db.user=your_neon_user\n");
+            content.append("# db.password=your_neon_password\n");
             content.append("# db.sslmode=require\n");
             content.append("# db.channel_binding=require\n");
         }
