@@ -1,0 +1,33 @@
+# ============================================================
+#  db.properties.example
+#  Copy this file to db.properties and fill in your credentials.
+#  ⚠️  NEVER commit db.properties — it contains real secrets!
+# ============================================================
+
+# ─── Database type ──────────────────────────────────────────
+# Accepted values: mysql | postgresql
+db.type=mysql
+
+# ─── Connection details ─────────────────────────────────────
+db.host=localhost
+db.port=3306
+db.name=money_on_the_run
+db.user=root
+db.password=your_password_here
+
+# ─── PostgreSQL / Neon extras (leave blank for MySQL) ───────
+# For Neon (cloud PostgreSQL) set: db.sslmode=require
+db.sslmode=
+db.channel_binding=
+
+# ============================================================
+#  Neon (PostgreSQL) example
+# ============================================================
+# db.type=postgresql
+# db.host=ep-xxxx.us-east-2.aws.neon.tech
+# db.port=5432
+# db.name=money_on_the_run
+# db.user=your_neon_user
+# db.password=your_neon_password
+# db.sslmode=require
+# db.channel_binding=disable

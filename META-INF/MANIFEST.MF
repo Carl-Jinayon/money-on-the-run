@@ -1,0 +1,8 @@
+Manifest-Version: 1.0
+Ant-Version: Apache Ant 1.10.17
+Created-By: 25.0.1+8-LTS-27 (Oracle Corporation)
+Class-Path: lib/AbsoluteLayout.jar lib/jbcrypt-0.4.jar lib/jcalendar-1
+ .4.jar lib/mysql-connector-j-9.6.0.jar lib/postgresql-42.7.11.jar
+X-COMMENT: Main-Class will be added automatically by build
+Main-Class: user_defined_classes.main
+

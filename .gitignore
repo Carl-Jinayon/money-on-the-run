@@ -1,0 +1,56 @@
+# ============================================================
+#  Student Budget System — Money on the Run
+#  .gitignore
+# ============================================================
+
+# ─── Build output ───────────────────────────────────────────
+build/
+dist/classes/
+dist/javadoc/
+dist/jlink/
+
+# Keep the pre-built runnable JAR but ignore build intermediates
+# Uncomment the line below if you do NOT want the JAR tracked
+# dist/Student_Budget_System.jar
+
+# ─── NetBeans IDE files ─────────────────────────────────────
+nbproject/private/
+nbproject/genfiles.properties
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# ─── IntelliJ IDEA ──────────────────────────────────────────
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# ─── Eclipse ────────────────────────────────────────────────
+.classpath
+.project
+.settings/
+bin/
+
+# ─── VS Code ────────────────────────────────────────────────
+.vscode/
+
+# ─── Database / secrets ─────────────────────────────────────
+# NEVER commit real credentials — use db.properties.example as a template
+db.properties
+
+# ─── OS-generated files ─────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Java misc ──────────────────────────────────────────────
+*.class
+*.log
+hs_err_pid*
+
+# ─── Compressed archives ────────────────────────────────────
+*.zip
+*.tar.gz
+*.rar
